@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ôn thi Cơ học Chất lỏng — Lý thuyết, Mô phỏng &amp; Đề mẫu</title>
+  <meta name="description" content="Trang web ôn thi kết thúc học phần Cơ học Chất lỏng: tóm tắt bám sát đề cương, mô phỏng tương tác trực quan, giải chi tiết đề thi mẫu, trắc nghiệm và flashcard.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230066a4'/%3E%3Cpath d='M32 10C22 25 14 33 14 42a18 18 0 0 0 36 0c0-9-8-17-18-32z' fill='%23ffffff'/%3E%3Cpath d='M22 42c0 5.5 4.5 10 10 10' stroke='%2300a896' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <div class="brand">
+        <a href="#dashboard" class="brand-link" data-nav="dashboard">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+              <path d="M16 3C10.5 11.2 6 15.8 6 20.8a10 10 0 0 0 20 0C26 15.8 21.5 11.2 16 3z" fill="currentColor"/>
+              <path d="M10.5 21.2c2.2 2.2 5.4 2.2 7.8 0 1.4-1.3 3-1.4 4.2-.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">Cơ học Chất lỏng</div>
+            <div class="brand-sub">Cẩm nang ôn thi cuối kỳ</div>
+          </div>
+        </a>
+        <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Đóng menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="nav-scroll">
+        <div class="nav-group">
+          <div class="nav-label">Bắt đầu</div>
+          <a href="#dashboard" class="nav-item active" data-nav="dashboard">
+            <span class="nav-ico">◎</span>
+            <span class="nav-text">Tổng quan &amp; Lộ trình</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label">Chuyên đề lý thuyết</div>
+          <a href="#ch1" class="nav-item" data-nav="ch1">
+            <span class="nav-num">01</span>
+            <span class="nav-text">Mở đầu &amp; Tính chất</span>
+            <span class="nav-dot" data-done-dot="ch1" title="Tiến độ"></span>
+          </a>
+          <a href="#ch2" class="nav-item" data-nav="ch2">
+            <span class="nav-num">02</span>
+            <span class="nav-text">Tĩnh học chất lỏng</span>
+            <span class="nav-tag hot">Đề mẫu</span>
+            <span class="nav-dot" data-done-dot="ch2"></span>
+          </a>
+          <a href="#ch3" class="nav-item" data-nav="ch3">
+            <span class="nav-num">03</span>
+            <span class="nav-text">Động học &amp; Liên tục</span>
+            <span class="nav-tag hot">Trọng tâm</span>
+            <span class="nav-dot" data-done-dot="ch3"></span>
+          </a>
+          <a href="#ch4" class="nav-item" data-nav="ch4">
+            <span class="nav-num">04</span>
+            <span class="nav-text">Bernoulli &amp; Enthalpy</span>
+            <span class="nav-tag hot">Trọng tâm</span>
+            <span class="nav-dot" data-done-dot="ch4"></span>
+          </a>
+          <a href="#ch5" class="nav-item" data-nav="ch5">
+            <span class="nav-num">05</span>
+            <span class="nav-text">N–S, Reynolds &amp; Sông</span>
+            <span class="nav-tag hot">Slide</span>
+            <span class="nav-dot" data-done-dot="ch5"></span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label">Thực hành &amp; Luyện thi</div>
+          <a href="#theory" class="nav-item" data-nav="theory">
+            <span class="nav-ico">§</span>
+            <span class="nav-text">Lý thuyết &amp; Chứng minh</span>
+            <span class="nav-tag hot">11 câu</span>
+          </a>
+          <a href="#problems" class="nav-item" data-nav="problems">
+            <span class="nav-ico">✎</span>
+            <span class="nav-text">Bài tập tự luận (31 bài)</span>
+          </a>
+          <a href="#labs" class="nav-item" data-nav="labs">
+            <span class="nav-ico">◈</span>
+            <span class="nav-text">Phòng thí nghiệm (7 Lab)</span>
+          </a>
+          <a href="#quiz" class="nav-item" data-nav="quiz">
+            <span class="nav-ico">✓</span>
+            <span class="nav-text">Trắc nghiệm (56 câu)</span>
+          </a>
+          <a href="#flashcards" class="nav-item" data-nav="flashcards">
+            <span class="nav-ico">⧉</span>
+            <span class="nav-text">Flashcards (36 thẻ)</span>
+          </a>
+          <a href="#cheatsheet" class="nav-item" data-nav="cheatsheet">
+            <span class="nav-ico">▤</span>
+            <span class="nav-text">Sổ tay 1 trang (In)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="scope-pill" title="Theo đúng yêu cầu phạm vi học">
+          <span class="scope-x">✕</span> Không thi: Áp lực thành cong
+        </div>
+        <div class="progress-mini">
+          <div class="progress-mini-head">
+            <span>Tiến độ ôn tập</span>
+            <strong id="sidebarPct">0%</strong>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="sidebarBar" style="width:0%"></div></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu điều hướng">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <div class="topbar-title" id="topbarTitle">Tổng quan &amp; Lộ trình ôn thi</div>
+        </div>
+        <div class="topbar-right">
+          <button class="search-trigger" id="searchTrigger" title="Tìm kiếm nhanh (Ctrl+K)">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="search-placeholder">Tìm công thức, bài tập...</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button class="icon-btn theme-btn" id="themeBtn" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
+            <svg class="ico-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="ico-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content" id="mainContent" tabindex="-1">
+        <!-- Rendered dynamically by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal-backdrop" id="searchModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-label="Tìm kiếm nội dung">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="searchInput" placeholder="Nhập từ khóa: Bernoulli, sai phân, hàm dòng, Navier-Stokes, tấm phẳng..." autocomplete="off">
+        <button class="kbd-btn" id="searchClose">Esc</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Classic scripts so double-clicking index.html via file:// works cleanly with zero CORS -->
+  <script src="js/mathtex.js"></script>
+  <script src="js/data-quiz.js"></script>
+  <script src="js/data-quiz-extra.js"></script>
+  <script src="js/data-problems.js"></script>
+  <script src="js/data-problems-extra.js"></script>
+  <script src="js/theory-deep.js"></script>
+  <script src="js/data-theory.js"></script>
+  <script src="js/labs.js"></script>
+  <script src="js/sections.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
